@@ -1,6 +1,7 @@
 import express, { Express, Request, Response, NextFunction } from 'express';
 import testRoutes from './routes/test.routes';
 import authRoutes from './routes/auth.routes';
+import usersRoutes from './routes/users.routes';
 
 const app: Express = express();
 
@@ -19,5 +20,6 @@ app.use((req: Request, res: Response, next: NextFunction) => {
 // Rutas
 app.use(testRoutes);
 app.use(authRoutes);
+app.use(usersRoutes);
 
 export default app;
