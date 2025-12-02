@@ -6,6 +6,9 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const express_1 = __importDefault(require("express"));
 const test_routes_1 = __importDefault(require("./routes/test.routes"));
 const auth_routes_1 = __importDefault(require("./routes/auth.routes"));
+const users_routes_1 = __importDefault(require("./routes/users.routes"));
+const chat_routes_1 = __importDefault(require("./routes/chat.routes"));
+const transcribe_routes_1 = __importDefault(require("./routes/transcribe.routes"));
 const app = (0, express_1.default)();
 // Middlewares base
 app.use(express_1.default.json());
@@ -21,4 +24,7 @@ app.use((req, res, next) => {
 // Rutas
 app.use(test_routes_1.default);
 app.use(auth_routes_1.default);
+app.use(users_routes_1.default);
+app.use(chat_routes_1.default);
+app.use(transcribe_routes_1.default);
 exports.default = app;
